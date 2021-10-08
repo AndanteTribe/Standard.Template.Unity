@@ -1,0 +1,25 @@
+{
+  "name": "com.unity.template.urp-blank",
+  "displayName": "3D URP",
+  "version": "2.0.1",
+  "type": "template",
+  "host": "hub",
+  "unity": "2021.2",
+  "description": "This template includes the settings and assets you need to start creating with the Universal Render Pipeline (URP).",
+  "dependencies": {
+    "com.unity.collab-proxy": "1.13.5",
+    "com.unity.render-pipelines.universal": "12.1.0",
+    "com.unity.test-framework": "1.1.29",
+    "com.unity.textmeshpro": "3.0.6",
+    "com.unity.timeline": "1.6.2",
+    "com.unity.ugui": "1.0.0"
+  },
+  "upmCi": {
+    "footprint": "f3dfdfd1cd289a396514d1cf3c763ca1334f4b73"
+  },
+  "repository": {
+    "url": "https://github.cds.internal.unity3d.com/unity/com.unity.template.urp-blank.git",
+    "type": "git",
+    "revision": "10c16024132f3df2af81279033f92ef7e4921037"
+  }
+}
