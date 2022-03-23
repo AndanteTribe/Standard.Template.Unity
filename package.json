@@ -1,7 +1,7 @@
 {
   "name": "com.unity.template.urp-blank",
   "displayName": "3D URP",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "type": "template",
   "host": "hub",
   "unity": "2021.2",
@@ -18,12 +18,15 @@
     "com.unity.ugui": "1.0.0",
     "com.unity.visualscripting": "1.7.6"
   },
+  "_upm": {
+    "changelog": "- Added PS5 to QualitySettings.asset.\n- Added GameCore platforms to QualitySettings.asset."
+  },
   "upmCi": {
-    "footprint": "854bb9a501370e7e3a5a17190c06139597be78bf"
+    "footprint": "5caadbab0d15244895cc9f8ebfcb0e58e98b9755"
   },
   "repository": {
     "url": "https://github.cds.internal.unity3d.com/unity/com.unity.template.urp-blank.git",
     "type": "git",
-    "revision": "efa3a1604019dfe8aea38cc1a7a1451d5e51e529"
+    "revision": "30a9991afa2abc425c444785a99bb980fd201bfc"
   }
 }
