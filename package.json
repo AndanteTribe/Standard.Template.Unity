@@ -1,32 +1,32 @@
 {
   "name": "com.unity.template.urp-blank",
   "displayName": "3D URP",
-  "version": "2.0.3",
+  "version": "2.0.6",
   "type": "template",
   "host": "hub",
   "unity": "2021.2",
   "description": "This template includes the settings and assets you need to start creating with the Universal Render Pipeline (URP).",
   "dependencies": {
-    "com.unity.collab-proxy": "1.15.7",
+    "com.unity.collab-proxy": "1.15.13",
     "com.unity.ide.rider": "3.0.12",
     "com.unity.ide.visualstudio": "2.0.14",
-    "com.unity.ide.vscode": "1.2.4",
+    "com.unity.ide.vscode": "1.2.5",
     "com.unity.render-pipelines.universal": "12.1.3",
-    "com.unity.test-framework": "1.1.29",
+    "com.unity.test-framework": "1.1.31",
     "com.unity.textmeshpro": "3.0.6",
-    "com.unity.timeline": "1.6.3",
+    "com.unity.timeline": "1.6.4",
     "com.unity.ugui": "1.0.0",
     "com.unity.visualscripting": "1.7.6"
   },
   "_upm": {
-    "changelog": "- Added PS5 to QualitySettings.asset.\n- Added GameCore platforms to QualitySettings.asset."
+    "changelog": "- Added prime library job as dependency"
   },
   "upmCi": {
-    "footprint": "5caadbab0d15244895cc9f8ebfcb0e58e98b9755"
+    "footprint": "56612fc060717999aa43335e689c11c18a7d88d5"
   },
   "repository": {
     "url": "https://github.cds.internal.unity3d.com/unity/com.unity.template.urp-blank.git",
     "type": "git",
-    "revision": "30a9991afa2abc425c444785a99bb980fd201bfc"
+    "revision": "bd6e4fd05ba0e9f293151969ca9d979e032a64d3"
   }
 }
