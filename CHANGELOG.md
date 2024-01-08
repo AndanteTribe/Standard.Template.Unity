@@ -4,12 +4,10 @@ All notable changes to this project template will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
-## [16.0.0] - 2024-03-27
-- Upgrade project for 2023.2
-
-## [14.0.0] - 2024-03-26
-- Enable Incremental GC in ProjectSettings
-- Enable Physics Reuse Collision Callback in ProjectSettings
+## [17.0.2] - 2024-01-08
+- Updated project to 2023.3
+- Enabled Render Graph
+- Added PC and Mobile QualitySettings levels
 
 ## [3.0.0] - 2022-10-20
 - Updated project to 2022.2 (necesarry because of material upgrades)

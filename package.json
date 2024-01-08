@@ -1,31 +1,31 @@
 {
   "name": "com.unity.template.urp-blank",
   "displayName": "3D URP",
-  "version": "16.0.0",
+  "version": "17.0.2",
   "type": "template",
   "host": "hub",
-  "unity": "2023.2",
+  "unity": "2023.3",
   "description": "This template includes the settings and assets you need to start creating with the Universal Render Pipeline (URP).",
   "dependencies": {
     "com.unity.ai.navigation": "2.0.0",
     "com.unity.collab-proxy": "2.2.0",
     "com.unity.ide.rider": "3.0.27",
     "com.unity.ide.visualstudio": "2.0.22",
-    "com.unity.render-pipelines.universal": "16.0.5",
-    "com.unity.test-framework": "1.3.9",
+    "com.unity.render-pipelines.universal": "17.0.1",
+    "com.unity.test-framework": "1.4.2",
     "com.unity.timeline": "1.8.6",
     "com.unity.ugui": "2.0.0",
-    "com.unity.visualscripting": "1.8.0"
+    "com.unity.visualscripting": "1.9.1"
   },
   "_upm": {
-    "changelog": "- Upgrade project for 2023.2"
+    "changelog": "- Updated project to 2023.3\n- Enabled Render Graph\n- Added PC and Mobile QualitySettings levels"
   },
   "upmCi": {
-    "footprint": "53ee0e3f02b6e04b5bd6809fcb8d60387f78897f"
+    "footprint": "803c1a0461375ec2e6f0ee5023b2ebde5dbc09c4"
   },
   "repository": {
     "url": "https://github.cds.internal.unity3d.com/unity/com.unity.template.urp-blank.git",
     "type": "git",
-    "revision": "c94e290e1aeb161e7c5029c5c78086b23c3592e3"
+    "revision": "8768ea0b910e3778657ffc9f15c4afeae651e611"
   }
 }
