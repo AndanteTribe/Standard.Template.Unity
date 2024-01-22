@@ -59,7 +59,6 @@ QualitySettings:
     terrainFadeLength: 5
     terrainMaxTrees: 50
     excludedTargetPlatforms:
-    - Nintendo Switch
     - Standalone
   - serializedVersion: 4
     name: PC
@@ -115,15 +114,16 @@ QualitySettings:
     terrainMaxTrees: 50
     excludedTargetPlatforms:
     - Android
-    - Nintendo Switch
     - iPhone
   m_TextureMipmapLimitGroupNames: []
   m_PerPlatformDefaultQuality:
     Android: 0
-    GameCoreXboxOne: 0
+    GameCoreScarlett: 1
+    GameCoreXboxOne: 1
     Lumin: 0
-    Nintendo Switch: 0
-    PS4: 0
+    Nintendo Switch: 1
+    PS4: 1
+    PS5: 1
     Server: 0
     Stadia: 0
     Standalone: 1
