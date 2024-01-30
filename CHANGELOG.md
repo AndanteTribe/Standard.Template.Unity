@@ -4,6 +4,9 @@ All notable changes to this project template will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [17.0.4] - 2024-01-30
+- Use Input System as default input handler
+
 ## [17.0.3] - 2024-01-22
 - Fixed missing and adjust QualitySettings levels for platforms
 

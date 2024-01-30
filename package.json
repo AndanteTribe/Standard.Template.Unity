@@ -1,7 +1,7 @@
 {
   "name": "com.unity.template.urp-blank",
   "displayName": "3D URP",
-  "version": "17.0.3",
+  "version": "17.0.4",
   "type": "template",
   "host": "hub",
   "unity": "2023.3",
@@ -11,6 +11,7 @@
     "com.unity.collab-proxy": "2.2.0",
     "com.unity.ide.rider": "3.0.27",
     "com.unity.ide.visualstudio": "2.0.22",
+    "com.unity.inputsystem": "1.8.0-pre.2",
     "com.unity.render-pipelines.universal": "17.0.1",
     "com.unity.test-framework": "1.4.2",
     "com.unity.timeline": "1.8.6",
@@ -18,14 +19,14 @@
     "com.unity.visualscripting": "1.9.1"
   },
   "_upm": {
-    "changelog": "- Fixed missing and adjust QualitySettings levels for platforms"
+    "changelog": "- Use Input System as default input handler"
   },
   "upmCi": {
-    "footprint": "7bd6224f12ca418ac11e2b74d58edefe23b0c707"
+    "footprint": "c68bab7c45c9be0da5bdb34d5d49bdcb09dc1ef7"
   },
   "repository": {
     "url": "https://github.cds.internal.unity3d.com/unity/com.unity.template.urp-blank.git",
     "type": "git",
-    "revision": "9710d69b0fe162bdd3a7e1ec9da0585c7fcdc545"
+    "revision": "bc0d19888a6180340e8422724fa38898863aea34"
   }
 }
