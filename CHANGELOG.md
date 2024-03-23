@@ -4,6 +4,13 @@ All notable changes to this project template will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [17.0.7] - 2024-03-23
+- Enabled depth copy after opaques on PC and disabled depth priming on PC
+- Set depth copy to after opaques (depth texture is still disabled) on mobile as well as disabled opaque copy on mobile.
+
+## [17.0.6] - 2024-03-11
+- Add a default render pipeline asset in Graphics Settings 
+
 ## [17.0.5] - 2024-02-14
 - Use stable version of Input System package
 

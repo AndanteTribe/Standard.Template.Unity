@@ -1,7 +1,7 @@
 {
   "name": "com.unity.template.urp-blank",
   "displayName": "3D URP",
-  "version": "17.0.5",
+  "version": "17.0.7",
   "type": "template",
   "host": "hub",
   "unity": "2023.3",
@@ -19,14 +19,14 @@
     "com.unity.visualscripting": "1.9.1"
   },
   "_upm": {
-    "changelog": "- Use stable version of Input System package"
+    "changelog": "- Enabled depth copy after opaques on PC and disabled depth priming on PC\n- Set depth copy to after opaques (depth texture is still disabled) on mobile as well as disabled opaque copy on mobile."
   },
   "upmCi": {
-    "footprint": "e96c9d937494235388efa523fcef6e8fc0cbd60b"
+    "footprint": "b49f1cf227855643d8fa1fa6a83a454ba3c501a0"
   },
   "repository": {
     "url": "https://github.cds.internal.unity3d.com/unity/com.unity.template.urp-blank.git",
     "type": "git",
-    "revision": "125a52b5e7086d0290a40474e03f3c1a40fb2e8c"
+    "revision": "c97a0c3ac8f0c043c133447879a340c98c96bf92"
   }
 }
