@@ -4,14 +4,9 @@ All notable changes to this project template will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
-## [4.0.0] - 2023-05-19
-- Updated project to 2023.2
-
-## [3.0.2] - 2022-12-12
-- Added prime library job as dependency
-
-## [3.0.1] - 2022-12-07
-- Added primed library
+## [14.0.0] - 2024-03-26
+- Enable Incremental GC in ProjectSettings
+- Enable Physics Reuse Collision Callback in ProjectSettings
 
 ## [3.0.0] - 2022-10-20
 - Updated project to 2022.2 (necesarry because of material upgrades)
