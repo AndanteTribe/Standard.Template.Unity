@@ -1,7 +1,7 @@
 {
   "name": "com.unity.template.urp-blank",
   "displayName": "3D URP",
-  "version": "17.0.7",
+  "version": "17.0.9",
   "type": "template",
   "host": "hub",
   "unity": "2023.3",
@@ -11,7 +11,7 @@
     "com.unity.collab-proxy": "2.2.0",
     "com.unity.ide.rider": "3.0.27",
     "com.unity.ide.visualstudio": "2.0.22",
-    "com.unity.inputsystem": "1.7.0",
+    "com.unity.inputsystem": "1.8.1",
     "com.unity.render-pipelines.universal": "17.0.1",
     "com.unity.test-framework": "1.4.2",
     "com.unity.timeline": "1.8.6",
@@ -19,14 +19,14 @@
     "com.unity.visualscripting": "1.9.1"
   },
   "_upm": {
-    "changelog": "- Enabled depth copy after opaques on PC and disabled depth priming on PC\n- Set depth copy to after opaques (depth texture is still disabled) on mobile as well as disabled opaque copy on mobile."
+    "changelog": "- Enable Incremental GC in ProjectSettings\n- Enable Physics Reuse Collision Callbacks in ProjectSettings\n- Upgrade Input System package"
   },
   "upmCi": {
-    "footprint": "b49f1cf227855643d8fa1fa6a83a454ba3c501a0"
+    "footprint": "c0049599cebf74941c988471cae731e8f794e6ac"
   },
   "repository": {
     "url": "https://github.cds.internal.unity3d.com/unity/com.unity.template.urp-blank.git",
     "type": "git",
-    "revision": "c97a0c3ac8f0c043c133447879a340c98c96bf92"
+    "revision": "efcae24dca64c219e862002d28d4bc3ca91d4643"
   }
 }
