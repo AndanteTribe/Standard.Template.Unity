@@ -4,8 +4,8 @@ using UnityEngine.Rendering;
 class DefaultRenderPipelineTest
 {
 	[Test]
-	public void CheckDefaultRenderPipeline() 
+	public void CheckDefaultRenderPipeline()
     {
-	    Assert.NotNull(GraphicsSettings.defaultRenderPipeline, "Default Render Pipeline in Project Settings > Graphics is null.");
+	    Assert.IsNull(GraphicsSettings.defaultRenderPipeline, "Default Render Pipeline in Project Settings > Graphics is not null.");
 	}
 }

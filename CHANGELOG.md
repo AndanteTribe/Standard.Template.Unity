@@ -4,6 +4,35 @@ All notable changes to this project template will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [17.1.0] - 2025-12-23
+
+### Changed
+
+- Upgraded project to 6.0.62f1 LTS
+- Set GPU Resident Drawer to Enabled on the RP Assets
+- Set the scene to the scene template outdoors. 
+
+## [17.0.15] - 2025-4-22
+- Updated ReadmeEditor to use UITK with more readable link colors
+
+## [17.0.14] - 2025-1-27
+- Upgrade input system version to 1.12.0 so that a warning message is shown on platforms which require additional platform specific input system packages to be installed.
+
+## [17.0.13] - 2024-12-19
+- Upgrade input system version to 1.11.2
+- Set InputHandler to input system exclusive
+
+## [17.0.12] - 2024-10-09
+- Upgrade serializedVersion
+
+## [17.0.11] - 2024-07-24
+- Refresh Library and Update Manifest for Unity 6
+
+## [17.0.10] - 2024-04-04
+- Restore Default Input Handler to "Both"
+- Create and assign default input actions
+- Update Editor Settings to prepare for trunk merge
+
 ## [17.0.9] - 2024-03-26
 - Enable Incremental GC in ProjectSettings
 - Enable Physics Reuse Collision Callbacks in ProjectSettings

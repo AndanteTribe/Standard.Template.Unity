@@ -1,32 +1,32 @@
 {
   "name": "com.unity.template.urp-blank",
   "displayName": "3D URP",
-  "version": "17.0.9",
+  "version": "17.1.0",
   "type": "template",
   "host": "hub",
-  "unity": "2023.3",
+  "unity": "6000.3",
   "description": "This template includes the settings and assets you need to start creating with the Universal Render Pipeline (URP).",
   "dependencies": {
-    "com.unity.ai.navigation": "2.0.0",
-    "com.unity.collab-proxy": "2.2.0",
-    "com.unity.ide.rider": "3.0.27",
-    "com.unity.ide.visualstudio": "2.0.22",
-    "com.unity.inputsystem": "1.8.1",
-    "com.unity.render-pipelines.universal": "17.0.1",
-    "com.unity.test-framework": "1.4.2",
-    "com.unity.timeline": "1.8.6",
+    "com.unity.ai.navigation": "2.0.9",
+    "com.unity.collab-proxy": "2.10.0",
+    "com.unity.ide.rider": "3.0.38",
+    "com.unity.ide.visualstudio": "2.0.25",
+    "com.unity.inputsystem": "1.14.2",
+    "com.unity.render-pipelines.universal": "17.0.4",
+    "com.unity.test-framework": "1.6.0",
+    "com.unity.timeline": "1.8.9",
     "com.unity.ugui": "2.0.0",
-    "com.unity.visualscripting": "1.9.1"
+    "com.unity.visualscripting": "1.9.7"
   },
   "_upm": {
-    "changelog": "- Enable Incremental GC in ProjectSettings\n- Enable Physics Reuse Collision Callbacks in ProjectSettings\n- Upgrade Input System package"
+    "changelog": "### Changed\n\n- Upgraded project to 6.0.62f1 LTS\n- Set GPU Resident Drawer to Enabled on the RP Assets\n- Set the scene to the scene template outdoors."
   },
   "upmCi": {
-    "footprint": "c0049599cebf74941c988471cae731e8f794e6ac"
+    "footprint": "bc400f99299a42b93ead0f53166e48d335ec3f3f"
   },
   "repository": {
-    "url": "https://github.cds.internal.unity3d.com/unity/com.unity.template.urp-blank.git",
+    "url": "https://github.cds.internal.unity3d.com/unity/unity.git",
     "type": "git",
-    "revision": "efcae24dca64c219e862002d28d4bc3ca91d4643"
+    "revision": "8fb74bcebbf998eb1416bfcf518d4fba1e87f88c"
   }
 }
