@@ -1,32 +1,32 @@
 {
   "name": "com.unity.template.urp-blank",
   "displayName": "3D URP",
-  "version": "17.1.0",
+  "version": "17.2.0",
   "type": "template",
   "host": "hub",
-  "unity": "6000.3",
+  "unity": "6000.6",
   "description": "This template includes the settings and assets you need to start creating with the Universal Render Pipeline (URP).",
   "dependencies": {
-    "com.unity.ai.navigation": "2.0.9",
-    "com.unity.collab-proxy": "2.10.0",
+    "com.unity.ai.navigation": "2.0.12",
+    "com.unity.collab-proxy": "2.12.4",
     "com.unity.ide.rider": "3.0.38",
-    "com.unity.ide.visualstudio": "2.0.25",
-    "com.unity.inputsystem": "1.14.2",
-    "com.unity.render-pipelines.universal": "17.0.4",
-    "com.unity.test-framework": "1.6.0",
-    "com.unity.timeline": "1.8.9",
-    "com.unity.ugui": "2.0.0",
-    "com.unity.visualscripting": "1.9.7"
+    "com.unity.ide.visualstudio": "2.0.26",
+    "com.unity.inputsystem": "1.19.0",
+    "com.unity.render-pipelines.universal": "17.6.0",
+    "com.unity.test-framework": "1.8.0",
+    "com.unity.timeline": "6.6.0",
+    "com.unity.ugui": "2.6.0",
+    "com.unity.visualscripting": "1.9.11"
   },
   "_upm": {
-    "changelog": "### Changed\n\n- Upgraded project to 6.0.62f1 LTS\n- Set GPU Resident Drawer to Enabled on the RP Assets\n- Set the scene to the scene template outdoors."
+    "changelog": "### Added\n- Added support for fast enter playmode [COPT-3752]\n\n### Changed\n- Upgraded version to 6000.6.0a5"
   },
   "upmCi": {
-    "footprint": "bc400f99299a42b93ead0f53166e48d335ec3f3f"
+    "footprint": "6e36229671fc42906501a6e87ac3e220597bc494"
   },
   "repository": {
     "url": "https://github.cds.internal.unity3d.com/unity/unity.git",
     "type": "git",
-    "revision": "8fb74bcebbf998eb1416bfcf518d4fba1e87f88c"
+    "revision": "71ea908cd272bbdc004c4e4e64bdbcccc433c13c"
   }
 }
