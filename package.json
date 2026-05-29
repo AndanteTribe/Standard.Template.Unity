@@ -1,7 +1,7 @@
 {
   "name": "com.unity.template.urp-blank",
   "displayName": "3D URP",
-  "version": "17.2.0",
+  "version": "17.2.1",
   "type": "template",
   "host": "hub",
   "unity": "6000.6",
@@ -19,14 +19,14 @@
     "com.unity.visualscripting": "1.9.11"
   },
   "_upm": {
-    "changelog": "### Added\n- Added support for fast enter playmode [COPT-3752]\n\n### Changed\n- Upgraded version to 6000.6.0a5"
+    "changelog": "### Changed\n- Removed library before publishing causing import issues when creating templates."
   },
   "upmCi": {
-    "footprint": "6e36229671fc42906501a6e87ac3e220597bc494"
+    "footprint": "a2f41ebb78ef6c4cc39f2cbbecbb161f436550ec"
   },
   "repository": {
     "url": "https://github.cds.internal.unity3d.com/unity/unity.git",
     "type": "git",
-    "revision": "71ea908cd272bbdc004c4e4e64bdbcccc433c13c"
+    "revision": "11cf0710d65d2167ffac694a4c93987f6d34f968"
   }
 }
