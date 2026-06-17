@@ -4,10 +4,15 @@ All notable changes to this project template will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [17.2.2] - 2026-06-17
+
+### Fixed
+- Fixed the URP blank template defaulting to Direct3D11 instead of Direct3D12 on Windows. [UUM-144623]
+
 ## [17.2.1] - 2026-05-29
 
 ### Changed
-- Removed library before publishing causing import issues when creating templates. 
+- Fixed an issue where the missing DataStore library folder caused import issues when creating templates.
 
 ## [17.2.0] - 2026-04-29
 
@@ -25,10 +30,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Set GPU Resident Drawer to Enabled on the RP Assets
 - Set the scene to the scene template outdoors. 
 
-## [17.0.15] - 2025-4-22
+## [17.0.15] - 2025-04-22
 - Updated ReadmeEditor to use UITK with more readable link colors
 
-## [17.0.14] - 2025-1-27
+## [17.0.14] - 2025-01-27
 - Upgrade input system version to 1.12.0 so that a warning message is shown on platforms which require additional platform specific input system packages to be installed.
 
 ## [17.0.13] - 2024-12-19

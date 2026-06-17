@@ -1,7 +1,7 @@
 {
   "name": "com.unity.template.urp-blank",
   "displayName": "3D URP",
-  "version": "17.2.1",
+  "version": "17.2.2",
   "type": "template",
   "host": "hub",
   "unity": "6000.6",
@@ -12,21 +12,21 @@
     "com.unity.ide.rider": "3.0.38",
     "com.unity.ide.visualstudio": "2.0.26",
     "com.unity.inputsystem": "1.19.0",
-    "com.unity.render-pipelines.universal": "17.6.0",
+    "com.unity.render-pipelines.universal": "17.7.0",
     "com.unity.test-framework": "1.8.0",
     "com.unity.timeline": "6.6.0",
     "com.unity.ugui": "2.6.0",
     "com.unity.visualscripting": "1.9.11"
   },
   "_upm": {
-    "changelog": "### Changed\n- Removed library before publishing causing import issues when creating templates."
+    "changelog": "### Fixed\n- Fixed the URP blank template defaulting to Direct3D11 instead of Direct3D12 on Windows. [UUM-144623]"
   },
   "upmCi": {
-    "footprint": "a2f41ebb78ef6c4cc39f2cbbecbb161f436550ec"
+    "footprint": "855ecaaec60d22d0c99659e5ee4756826e72ae63"
   },
   "repository": {
     "url": "https://github.cds.internal.unity3d.com/unity/unity.git",
     "type": "git",
-    "revision": "11cf0710d65d2167ffac694a4c93987f6d34f968"
+    "revision": "ce502e66cce15ccfdadea52182f225df7ded20ef"
   }
 }
