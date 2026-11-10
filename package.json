@@ -1,7 +1,7 @@
 {
   "name": "com.unity.template.urp-blank",
   "displayName": "3D URP",
-  "version": "17.3.0",
+  "version": "17.3.2",
   "type": "template",
   "host": "hub",
   "unity": "6000.7",
@@ -16,14 +16,14 @@
     "com.unity.modules.vectorgraphics": "1.0.0"
   },
   "_upm": {
-    "changelog": "### Changed\n- Upgraded project to Unity 6000.7\n- Disabled static batching"
+    "changelog": "### Changed\n- The scene template dialog is shown the first time the project is opened."
   },
   "upmCi": {
-    "footprint": "6e476d6da65ee49be93e968b9ef0954b2d3c8bfd"
+    "footprint": "2e2b2159ab2c95f4f07be8e9c514efdde0f4f916"
   },
   "repository": {
     "url": "https://github.cds.internal.unity3d.com/unity/unity.git",
     "type": "git",
-    "revision": "3827f2bc55a31ab074afbb8d779ea2d647f6b49d"
+    "revision": "ba4a3c2f9a6698813e5ca2da571e0036d3d9abe2"
   }
 }

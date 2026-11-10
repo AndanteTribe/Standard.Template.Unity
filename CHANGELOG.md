@@ -4,6 +4,16 @@ All notable changes to this project template will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [17.3.2] - 2026-11-10
+
+### Changed
+- The scene template dialog is shown the first time the project is opened.
+
+## [17.3.1] - 2026-10-23
+
+### Changed
+- UUM-158364: fixed product name and bundle identifiers (Standalone, Android, iOS)
+
 ## [17.3.0] - 2026-09-10
 
 ### Changed
