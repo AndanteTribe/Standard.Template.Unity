@@ -4,4 +4,20 @@
 PresetManager:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_DefaultPresets: {}
+  m_DefaultPresets:
+  - first:
+      m_NativeTypeID: 1006
+      m_ManagedTypePPtr: {fileID: 0}
+      m_ManagedTypeFallback: 
+    second:
+    - m_Preset: {fileID: 2655988077585873504, guid: d9d342cf1ab4f2142b9131741c8575df, type: 2}
+      m_Filter: glob:"Packages/resources/Contents/Sprites/UI/**"
+      m_Disabled: 0
+  - first:
+      m_NativeTypeID: 1210832254
+      m_ManagedTypePPtr: {fileID: 0}
+      m_ManagedTypeFallback: 
+    second:
+    - m_Preset: {fileID: 2655988077585873504, guid: 1ac497f903a5e8245b38d1380e1e74ee, type: 2}
+      m_Filter: glob:"Packages/resources/Contents/SpriteAtlases/UI/**"
+      m_Disabled: 0

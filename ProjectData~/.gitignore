@@ -137,5 +137,8 @@ crashlytics-build.properties
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
 
+# Package lock generated when the template is opened
+/Packages/packages-lock.json
+
 # NuGetForUnity
 /Packages/nuget-packages/
