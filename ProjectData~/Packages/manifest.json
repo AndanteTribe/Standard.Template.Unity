@@ -9,12 +9,28 @@
     }
   ],
   "dependencies": {
+    "com.annulusgames.lit-motion": "https://github.com/annulusgames/LitMotion.git?path=src/LitMotion/Assets/LitMotion#v2.0.2",
+    "com.cysharp.csprojmodifier": "https://github.com/Cysharp/CsprojModifier.git?path=src/CsprojModifier/Assets/CsprojModifier#1.3.0",
+    "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
+    "com.github-glitchenzo.nugetforunity": "https://github.com/GlitchEnzo/NuGetForUnity.git?path=/src/NuGetForUnity",
+    "com.unity.cinemachine": "6.7.0",
     "com.unity.ide.rider": "3.1.3",
     "com.unity.inputsystem": "6.7.0",
     "com.unity.pipeline": "1.2.0",
     "com.unity.render-pipelines.universal": "17.7.0",
     "com.unity.test-framework": "1.9.0",
     "com.unity.timeline": "6.7.0",
-    "com.unity.ugui": "2.7.0"
+    "com.unity.ugui": "2.7.0",
+    "jp.andantetribe.bindings": "1.0.0",
+    "jp.andantetribe.debugtoolkit": "1.0.0",
+    "jp.andantetribe.gameobjectpool": "2.0.2",
+    "jp.andantetribe.lengthy": "1.0.0",
+    "jp.andantetribe.objectreference": "1.0.4",
+    "jp.andantetribe.radio": "1.1.2",
+    "jp.andantetribe.standardui": "2.0.1",
+    "jp.andantetribe.transition": "1.1.0",
+    "jp.andantetribe.unitaskplus": "1.3.0",
+    "jp.andantetribe.unityextensions": "1.1.1",
+    "jp.hadashikick.vcontainer": "https://github.com/hadashiA/VContainer.git?path=VContainer/Assets/VContainer",
   }
 }
