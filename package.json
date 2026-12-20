@@ -1,11 +1,14 @@
 {
-  "name": "com.unity.template.urp-blank",
-  "displayName": "3D URP",
-  "version": "17.3.2",
+  "name": "jp.andantetribe.template.standard",
+  "displayName": "AndanteTribe Standard",
+  "version": "0.1.0",
+  "author": {
+    "name": "AndanteTribe"
+  },
   "type": "template",
   "host": "hub",
   "unity": "6000.7",
-  "description": "This template includes the settings and assets you need to start creating with the Universal Render Pipeline (URP).",
+  "description": "A Unity project template featuring AndanteTribe's curated libraries and optimized project settings.",
   "dependencies": {
     "com.unity.ide.rider": "3.0.40",
     "com.unity.ide.visualstudio": "2.0.28",
@@ -15,15 +18,8 @@
     "com.unity.collab-proxy": "2.13.6",
     "com.unity.modules.vectorgraphics": "1.0.0"
   },
-  "_upm": {
-    "changelog": "### Changed\n- The scene template dialog is shown the first time the project is opened."
-  },
-  "upmCi": {
-    "footprint": "2e2b2159ab2c95f4f07be8e9c514efdde0f4f916"
-  },
   "repository": {
-    "url": "https://github.cds.internal.unity3d.com/unity/unity.git",
-    "type": "git",
-    "revision": "ba4a3c2f9a6698813e5ca2da571e0036d3d9abe2"
+    "url": "https://github.com/AndanteTribe/Standard.Template.Unity.git",
+    "type": "git"
   }
 }

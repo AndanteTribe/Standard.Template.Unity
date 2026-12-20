@@ -122,8 +122,8 @@
         "com.unity.graph-authoring": "1.0.0"
       }
     },
-    "com.unity.template.urp-blank": {
-      "version": "file:com.unity.template.urp-blank",
+    "jp.andantetribe.template.standard": {
+      "version": "file:jp.andantetribe.template.standard",
       "depth": 0,
       "source": "embedded",
       "dependencies": {

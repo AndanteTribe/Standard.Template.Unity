@@ -1,5 +1,7 @@
-# 3D URP Blank Template
+# AndanteTribe Standard
 
-This template contains the basic project setup and recommended settings required for a URP 3D project.
+AndanteTribe Standard is a Unity project template designed to bring together AndanteTribe's curated libraries and optimized project settings.
 
-You can use **#devs-templates** on Slack to provide feedback or ask questions regarding this template.
+It builds on Unity's URP Blank template (`com.unity.template.urp-blank`).
+
+The original Unity template is licensed under the [Unity Companion License](LICENSE.md).
