@@ -141,4 +141,7 @@ crashlytics-build.properties
 /Packages/packages-lock.json
 
 # NuGetForUnity
-/Packages/nuget-packages/
+/Packages/nuget-packages/packages.config
+/Packages/nuget-packages/packages.config.meta
+/Packages/nuget-packages/InstalledPackages/
+/Packages/nuget-packages/InstalledPackages.meta
