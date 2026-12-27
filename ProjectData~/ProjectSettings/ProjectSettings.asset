@@ -179,10 +179,7 @@ PlayerSettings:
   androidSupportedAspectRatio: 1
   androidMaxAspectRatio: 2.1
   androidMinAspectRatio: 1
-  applicationIdentifier:
-    Android: jp.andantetribe.standard
-    Standalone: jp.andantetribe.standard
-    iPhone: jp.andantetribe.standard
+  applicationIdentifier: {}
   buildNumber:
     Standalone: 0
     VisionOS: 0
