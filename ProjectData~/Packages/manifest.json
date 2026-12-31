@@ -23,6 +23,7 @@
     "com.unity.timeline": "6.7.0",
     "com.unity.ugui": "2.7.0",
     "jp.andantetribe.bindings": "1.0.0",
+    "jp.andantetribe.bootstrap": "1.0.0",
     "jp.andantetribe.debugtoolkit": "1.0.0",
     "jp.andantetribe.gameobjectpool": "2.0.2",
     "jp.andantetribe.lengthy": "1.0.0",
